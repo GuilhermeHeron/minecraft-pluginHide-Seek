@@ -1,0 +1,15 @@
+name: HideAndSeek
+version: '1.0-SNAPSHOT'
+main: com.seu.plugin.HideAndSeek
+api-version: 1.8
+authors: [SeuNome]
+description: Plugin de Esconde-Esconde para Minecraft 1.8
+commands:
+  hideandseek:
+    description: Comando principal do HideAndSeek
+    aliases: [hs, hide]
+    usage: /<command> <open|close|start|join|leave|setlocation|admin>
+permissions:
+  hideandseek.admin:
+    description: Permite usar comandos administrativos do plugin e ignorar verificações de inventário
+    default: op 

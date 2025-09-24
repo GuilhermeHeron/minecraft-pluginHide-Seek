@@ -1,0 +1,9 @@
+com\seu\plugin\commands\HideAndSeekCommand.class
+com\seu\plugin\HideAndSeek.class
+com\seu\plugin\menu\AdminMenu.class
+com\seu\plugin\listeners\GameListener.class
+com\seu\plugin\listeners\MenuListener.class
+com\seu\plugin\manager\GameManager.class
+com\seu\plugin\manager\GameManager$1.class
+com\seu\plugin\manager\ConfigManager.class
+com\seu\plugin\manager\LocationManager.class

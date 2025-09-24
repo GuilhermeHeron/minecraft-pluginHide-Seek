@@ -1,0 +1,20 @@
+[
+  {
+    "uuid": "fc3d5603-b458-3c3e-aa8e-c70fa317e30f",
+    "name": "XenoRose",
+    "level": 4,
+    "bypassesPlayerLimit": false
+  },
+  {
+    "uuid": "a95b2c06-3e41-3b97-b9cc-6ce7b04e658c",
+    "name": "LinuxHero",
+    "level": 4,
+    "bypassesPlayerLimit": false
+  },
+  {
+    "uuid": "38d40ef4-da85-3c14-9828-bf66d4512fad",
+    "name": "LnX",
+    "level": 4,
+    "bypassesPlayerLimit": false
+  }
+]

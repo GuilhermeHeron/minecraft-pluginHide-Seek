@@ -1,0 +1,338 @@
+[14:32:47] [Server thread/INFO]: Starting minecraft server version 1.8.8
+[14:32:47] [Server thread/INFO]: Loading properties
+[14:32:47] [Server thread/INFO]: Default game type: SURVIVAL
+[14:32:47] [Server thread/INFO]: This server is running CraftBukkit version git-Spigot-db6de12-18fbb24 (MC: 1.8.8) (Implementing API version 1.8.8-R0.1-SNAPSHOT)
+[14:32:47] [Server thread/INFO]: Debug logging is disabled
+[14:32:47] [Server thread/INFO]: Using 4 threads for Netty based IO
+[14:32:47] [Server thread/INFO]: Server Ping Player Sample Count: 12
+
+[14:32:47] [Server thread/INFO]: Generating keypair
+[14:32:47] [Server thread/INFO]: Starting Minecraft server on *:25565
+[14:32:47] [Server thread/INFO]: Using default channel type
+[14:32:47] [Server thread/INFO]: Your platform does not provide complete low-level API for accessing direct buffers reliably. Unless explicitly requested, heap buffer will always be preferred to avoid potential system unstability.
+[14:32:47] [Server thread/INFO]: Set PluginClassLoader as parallel capable
+[14:32:47] [Server thread/INFO]: [AlwaysDay] Loading AlwaysDay v2.2.8
+[14:32:47] [Server thread/INFO]: [SkinsRestorer] Loading SkinsRestorer v15.5.2
+[14:32:47] [Server thread/INFO]: [WorldEdit] Loading WorldEdit v6.1.8-SNAPSHOT;cd4729f
+[14:32:47] [Server thread/INFO]: [HideAndSeek] Loading HideAndSeek v1.0-SNAPSHOT
+[14:32:47] [Server thread/INFO]: [System] Loading System v1.14.3
+[14:32:47] [Server thread/INFO]: [Multiverse-Core] Loading Multiverse-Core v2.5-b699
+[14:32:47] [Server thread/INFO]: [WorldGuard] Loading WorldGuard v6.1-TRADUZIDA
+[14:32:47] [Server thread/INFO]: [SkinsRestorer] Enabling SkinsRestorer v15.5.2
+[14:32:47] [Server thread/WARN]: [33;1m[[32;22mSkinsRestorer[33;1m] [0;39m[33;1mYou must agree to the rules at 'commands.perSkinPermissionsConsent' in the config to use per skin permissions.[0;39m
+[14:32:48] [Server thread/INFO]: [33;1m[[32;22mSkinsRestorer[33;1m] [0;39m[32;1mRunning on Minecraft [33;1m1.8.8[32;1m.[0;39m[m
+
+[14:32:48] [Server thread/WARN]: **** SERVER IS RUNNING IN OFFLINE/INSECURE MODE!
+[14:32:48] [Server thread/WARN]: The server will make no attempt to authenticate usernames. Beware.
+[14:32:48] [Server thread/WARN]: While this makes the game possible to play without internet access, it also opens up the ability for hackers to connect with any username they choose.
+[14:32:48] [Server thread/WARN]: To change this, set "online-mode" to "true" in the server.properties file.
+[14:32:48] [Server thread/INFO]: **** Beginning UUID conversion, this may take A LONG time ****
+[14:32:48] [Server thread/INFO]: Preparing level "world"
+[14:32:48] [Server thread/INFO]: -------- World Settings For [world] --------
+[14:32:48] [Server thread/INFO]: Item Merge Radius: 2.5
+[14:32:48] [Server thread/INFO]: View Distance: 10
+[14:32:48] [Server thread/INFO]: Item Despawn Rate: 6000
+[14:32:48] [Server thread/INFO]: Chunks to Grow per Tick: 650
+[14:32:48] [Server thread/INFO]: Clear tick list: false
+[14:32:48] [Server thread/INFO]: Arrow Despawn Rate: 1200
+[14:32:48] [Server thread/INFO]: Allow Zombie Pigmen to spawn from portal blocks: true
+[14:32:48] [Server thread/INFO]: Zombie Aggressive Towards Villager: true
+[14:32:48] [Server thread/INFO]: Experience Merge Radius: 3.0
+[14:32:48] [Server thread/INFO]: Entity Tracking Range: Pl 48 / An 48 / Mo 48 / Mi 32 / Other 64
+[14:32:48] [Server thread/INFO]: Random Lighting Updates: false
+[14:32:48] [Server thread/INFO]: Tile Max Tick Time: 50ms Entity max Tick Time: 50ms
+[14:32:48] [Server thread/INFO]: Nerfing mobs spawned from spawners: false
+[14:32:48] [Server thread/INFO]: Structure Info Saving: true
+[14:32:48] [Server thread/INFO]: Mob Spawn Range: 4
+[14:32:48] [Server thread/INFO]: Custom Map Seeds:  Village: 10387312 Feature: 14357617
+[14:32:48] [Server thread/INFO]: Max TNT Explosions: 100
+[14:32:48] [Server thread/INFO]: Cactus Growth Modifier: 100%
+[14:32:48] [Server thread/INFO]: Cane Growth Modifier: 100%
+[14:32:48] [Server thread/INFO]: Melon Growth Modifier: 100%
+[14:32:48] [Server thread/INFO]: Mushroom Growth Modifier: 100%
+[14:32:48] [Server thread/INFO]: Pumpkin Growth Modifier: 100%
+[14:32:48] [Server thread/INFO]: Sapling Growth Modifier: 100%
+[14:32:48] [Server thread/INFO]: Wheat Growth Modifier: 100%
+[14:32:48] [Server thread/INFO]: NetherWart Growth Modifier: 100%
+[14:32:48] [Server thread/INFO]: Entity Activation Range: An 32 / Mo 32 / Mi 16
+[14:32:48] [Server thread/INFO]: Sending up to 10 chunks per packet
+[14:32:48] [Server thread/INFO]: Max Entity Collisions: 8
+[14:32:48] [Server thread/INFO]: Hopper Transfer: 8 Hopper Check: 8 Hopper Amount: 1
+[14:32:48] [Server thread/INFO]: Anti X-Ray: true
+[14:32:48] [Server thread/INFO]: 	Engine Mode: 1
+[14:32:48] [Server thread/INFO]: 	Hidden Blocks: [14, 15, 16, 21, 48, 49, 54, 56, 73, 74, 82, 129, 130]
+[14:32:48] [Server thread/INFO]: 	Replace Blocks: [1, 5]
+[14:32:48] [Server thread/INFO]: Preparing start region for level 0 (Seed: 9077067722873569276)
+[14:32:48] [Server thread/INFO]: [AlwaysDay] Enabling AlwaysDay v2.2.8
+[14:32:48] [Server thread/INFO]: [AlwaysDay] AlwaysDay v2.2.8 is now enabled.
+[14:32:48] [Server thread/INFO]: Please donate at the AlwaysDay page (http://dev.bukkit.org/server-mods/always-day/) if you are enjoying this plugin! Any contributions are greatly appreciated!
+[14:32:48] [Server thread/INFO]: [WorldEdit] Enabling WorldEdit v6.1.8-SNAPSHOT;cd4729f
+[14:32:48] [Server thread/INFO]: WEPIF: Usando a API Bukkit para configurar as permissoes.
+[14:32:48] [pool-7-thread-1/WARN]: [Fatal Error] :6:3: O tipo de elemento hr" deve ser encerrado pela tag final correspondente "</hr>".
+
+[14:32:48] [pool-7-thread-1/WARN]: [AlwaysDay] Could not connect to dev.bukkit.org, please try again later.
+[14:32:48] [Server thread/INFO]: [WorldEdit] Usando com.sk89q.worldedit.bukkit.adapter.impl.Spigot_v1_8_R3 como o adaptador Bukkit. 
+[14:32:48] [Server thread/WARN]: [WorldEdit] WorldEdit detectou que voce esta usando o Java 7 (com base na versão detectada21.0.6).
+[14:32:48] [Server thread/WARN]: [WorldEdit] O WorldEdit deixara de suportar Java menos que a versao 8 no futuro, devido ao Java 7 ser o EOL desde abril de 2015. Atualize seu servidor para o Java 8.
+[14:32:48] [Server thread/INFO]: [HideAndSeek] Enabling HideAndSeek v1.0-SNAPSHOT
+[14:32:48] [Server thread/INFO]: [HideAndSeek] HideAndSeek foi ativado com sucesso!
+[14:32:48] [Server thread/INFO]: [System] Enabling System v1.14.3
+[14:32:48] [Server thread/INFO]: [0;31;1m[System] Legendchat nao encontrado, desativando addons![m
+
+[14:32:48] [Server thread/INFO]: [0;31;1m[System] McMMO nao encontrado, desativando addons![m
+
+[14:32:48] [Server thread/INFO]: [0;31;1m[System] Factions nao encontrado, desativando addons![m
+
+[14:32:48] [Server thread/INFO]: [Multiverse-Core] Enabling Multiverse-Core v2.5-b699
+[14:32:48] [Server thread/WARN]: [Multiverse-Core] WorldManager: Can't load this world because the folder was deleted/moved: nossomapa
+[14:32:48] [Server thread/WARN]: [Multiverse-Core] Use '/mv remove' to remove it from the config!
+[14:32:48] [Server thread/INFO]: -------- World Settings For [newmap] --------
+[14:32:48] [Server thread/INFO]: Item Merge Radius: 2.5
+[14:32:48] [Server thread/INFO]: View Distance: 10
+[14:32:48] [Server thread/INFO]: Item Despawn Rate: 6000
+[14:32:48] [Server thread/INFO]: Chunks to Grow per Tick: 650
+[14:32:48] [Server thread/INFO]: Clear tick list: false
+[14:32:48] [Server thread/INFO]: Arrow Despawn Rate: 1200
+[14:32:48] [Server thread/INFO]: Allow Zombie Pigmen to spawn from portal blocks: true
+[14:32:48] [Server thread/INFO]: Zombie Aggressive Towards Villager: true
+[14:32:48] [Server thread/INFO]: Experience Merge Radius: 3.0
+[14:32:48] [Server thread/INFO]: Entity Tracking Range: Pl 48 / An 48 / Mo 48 / Mi 32 / Other 64
+[14:32:48] [Server thread/INFO]: Random Lighting Updates: false
+[14:32:48] [Server thread/INFO]: Tile Max Tick Time: 50ms Entity max Tick Time: 50ms
+[14:32:48] [Server thread/INFO]: Nerfing mobs spawned from spawners: false
+[14:32:48] [Server thread/INFO]: Structure Info Saving: true
+[14:32:48] [Server thread/INFO]: Mob Spawn Range: 4
+[14:32:48] [Server thread/INFO]: Custom Map Seeds:  Village: 10387312 Feature: 14357617
+[14:32:48] [Server thread/INFO]: Max TNT Explosions: 100
+[14:32:48] [Server thread/INFO]: Cactus Growth Modifier: 100%
+[14:32:48] [Server thread/INFO]: Cane Growth Modifier: 100%
+[14:32:48] [Server thread/INFO]: Melon Growth Modifier: 100%
+[14:32:48] [Server thread/INFO]: Mushroom Growth Modifier: 100%
+[14:32:48] [Server thread/INFO]: Pumpkin Growth Modifier: 100%
+[14:32:48] [Server thread/INFO]: Sapling Growth Modifier: 100%
+[14:32:48] [Server thread/INFO]: Wheat Growth Modifier: 100%
+[14:32:48] [Server thread/INFO]: NetherWart Growth Modifier: 100%
+[14:32:48] [Server thread/INFO]: Entity Activation Range: An 32 / Mo 32 / Mi 16
+[14:32:48] [Server thread/INFO]: Sending up to 10 chunks per packet
+[14:32:48] [Server thread/INFO]: Max Entity Collisions: 8
+[14:32:48] [Server thread/INFO]: Hopper Transfer: 8 Hopper Check: 8 Hopper Amount: 1
+[14:32:48] [Server thread/INFO]: Anti X-Ray: true
+[14:32:48] [Server thread/INFO]: 	Engine Mode: 1
+[14:32:48] [Server thread/INFO]: 	Hidden Blocks: [14, 15, 16, 21, 48, 49, 54, 56, 73, 74, 82, 129, 130]
+[14:32:48] [Server thread/INFO]: 	Replace Blocks: [1, 5]
+[14:32:48] [Server thread/INFO]: Preparing start region for level 1 (Seed: 6645989485163433512)
+[14:32:48] [Server thread/INFO]: -------- World Settings For [scooby] --------
+[14:32:48] [Server thread/INFO]: Item Merge Radius: 2.5
+[14:32:48] [Server thread/INFO]: View Distance: 10
+[14:32:48] [Server thread/INFO]: Item Despawn Rate: 6000
+[14:32:48] [Server thread/INFO]: Chunks to Grow per Tick: 650
+[14:32:48] [Server thread/INFO]: Clear tick list: false
+[14:32:48] [Server thread/INFO]: Arrow Despawn Rate: 1200
+[14:32:48] [Server thread/INFO]: Allow Zombie Pigmen to spawn from portal blocks: true
+[14:32:48] [Server thread/INFO]: Zombie Aggressive Towards Villager: true
+[14:32:48] [Server thread/INFO]: Experience Merge Radius: 3.0
+[14:32:48] [Server thread/INFO]: Entity Tracking Range: Pl 48 / An 48 / Mo 48 / Mi 32 / Other 64
+[14:32:48] [Server thread/INFO]: Random Lighting Updates: false
+[14:32:48] [Server thread/INFO]: Tile Max Tick Time: 50ms Entity max Tick Time: 50ms
+[14:32:48] [Server thread/INFO]: Nerfing mobs spawned from spawners: false
+[14:32:48] [Server thread/INFO]: Structure Info Saving: true
+[14:32:48] [Server thread/INFO]: Mob Spawn Range: 4
+[14:32:48] [Server thread/INFO]: Custom Map Seeds:  Village: 10387312 Feature: 14357617
+[14:32:48] [Server thread/INFO]: Max TNT Explosions: 100
+[14:32:48] [Server thread/INFO]: Cactus Growth Modifier: 100%
+[14:32:48] [Server thread/INFO]: Cane Growth Modifier: 100%
+[14:32:48] [Server thread/INFO]: Melon Growth Modifier: 100%
+[14:32:48] [Server thread/INFO]: Mushroom Growth Modifier: 100%
+[14:32:48] [Server thread/INFO]: Pumpkin Growth Modifier: 100%
+[14:32:48] [Server thread/INFO]: Sapling Growth Modifier: 100%
+[14:32:48] [Server thread/INFO]: Wheat Growth Modifier: 100%
+[14:32:48] [Server thread/INFO]: NetherWart Growth Modifier: 100%
+[14:32:48] [Server thread/INFO]: Entity Activation Range: An 32 / Mo 32 / Mi 16
+[14:32:48] [Server thread/INFO]: Sending up to 10 chunks per packet
+[14:32:48] [Server thread/INFO]: Max Entity Collisions: 8
+[14:32:48] [Server thread/INFO]: Hopper Transfer: 8 Hopper Check: 8 Hopper Amount: 1
+[14:32:48] [Server thread/INFO]: Anti X-Ray: true
+[14:32:48] [Server thread/INFO]: 	Engine Mode: 1
+[14:32:48] [Server thread/INFO]: 	Hidden Blocks: [14, 15, 16, 21, 48, 49, 54, 56, 73, 74, 82, 129, 130]
+[14:32:48] [Server thread/INFO]: 	Replace Blocks: [1, 5]
+[14:32:48] [Server thread/INFO]: Preparing start region for level 2 (Seed: -4062059955205464277)
+[14:32:48] [Server thread/INFO]: -------- World Settings For [tazermap] --------
+[14:32:48] [Server thread/INFO]: Item Merge Radius: 2.5
+[14:32:48] [Server thread/INFO]: View Distance: 10
+[14:32:48] [Server thread/INFO]: Item Despawn Rate: 6000
+[14:32:48] [Server thread/INFO]: Chunks to Grow per Tick: 650
+[14:32:48] [Server thread/INFO]: Clear tick list: false
+[14:32:48] [Server thread/INFO]: Arrow Despawn Rate: 1200
+[14:32:48] [Server thread/INFO]: Allow Zombie Pigmen to spawn from portal blocks: true
+[14:32:48] [Server thread/INFO]: Zombie Aggressive Towards Villager: true
+[14:32:48] [Server thread/INFO]: Experience Merge Radius: 3.0
+[14:32:48] [Server thread/INFO]: Entity Tracking Range: Pl 48 / An 48 / Mo 48 / Mi 32 / Other 64
+[14:32:48] [Server thread/INFO]: Random Lighting Updates: false
+[14:32:48] [Server thread/INFO]: Tile Max Tick Time: 50ms Entity max Tick Time: 50ms
+[14:32:48] [Server thread/INFO]: Nerfing mobs spawned from spawners: false
+[14:32:48] [Server thread/INFO]: Structure Info Saving: true
+[14:32:48] [Server thread/INFO]: Mob Spawn Range: 4
+[14:32:48] [Server thread/INFO]: Custom Map Seeds:  Village: 10387312 Feature: 14357617
+[14:32:48] [Server thread/INFO]: Max TNT Explosions: 100
+[14:32:48] [Server thread/INFO]: Cactus Growth Modifier: 100%
+[14:32:48] [Server thread/INFO]: Cane Growth Modifier: 100%
+[14:32:48] [Server thread/INFO]: Melon Growth Modifier: 100%
+[14:32:48] [Server thread/INFO]: Mushroom Growth Modifier: 100%
+[14:32:48] [Server thread/INFO]: Pumpkin Growth Modifier: 100%
+[14:32:48] [Server thread/INFO]: Sapling Growth Modifier: 100%
+[14:32:48] [Server thread/INFO]: Wheat Growth Modifier: 100%
+[14:32:48] [Server thread/INFO]: NetherWart Growth Modifier: 100%
+[14:32:48] [Server thread/INFO]: Entity Activation Range: An 32 / Mo 32 / Mi 16
+[14:32:48] [Server thread/INFO]: Sending up to 10 chunks per packet
+[14:32:48] [Server thread/INFO]: Max Entity Collisions: 8
+[14:32:48] [Server thread/INFO]: Hopper Transfer: 8 Hopper Check: 8 Hopper Amount: 1
+[14:32:48] [Server thread/INFO]: Anti X-Ray: true
+[14:32:48] [Server thread/INFO]: 	Engine Mode: 1
+[14:32:48] [Server thread/INFO]: 	Hidden Blocks: [14, 15, 16, 21, 48, 49, 54, 56, 73, 74, 82, 129, 130]
+[14:32:48] [Server thread/INFO]: 	Replace Blocks: [1, 5]
+[14:32:48] [Server thread/INFO]: Preparing start region for level 3 (Seed: 208223431805670350)
+[14:32:49] [Server thread/INFO]: -------- World Settings For [fnaf] --------
+[14:32:49] [Server thread/INFO]: Item Merge Radius: 2.5
+[14:32:49] [Server thread/INFO]: View Distance: 10
+[14:32:49] [Server thread/INFO]: Item Despawn Rate: 6000
+[14:32:49] [Server thread/INFO]: Chunks to Grow per Tick: 650
+[14:32:49] [Server thread/INFO]: Clear tick list: false
+[14:32:49] [Server thread/INFO]: Arrow Despawn Rate: 1200
+[14:32:49] [Server thread/INFO]: Allow Zombie Pigmen to spawn from portal blocks: true
+[14:32:49] [Server thread/INFO]: Zombie Aggressive Towards Villager: true
+[14:32:49] [Server thread/INFO]: Experience Merge Radius: 3.0
+[14:32:49] [Server thread/INFO]: Entity Tracking Range: Pl 48 / An 48 / Mo 48 / Mi 32 / Other 64
+[14:32:49] [Server thread/INFO]: Random Lighting Updates: false
+[14:32:49] [Server thread/INFO]: Tile Max Tick Time: 50ms Entity max Tick Time: 50ms
+[14:32:49] [Server thread/INFO]: Nerfing mobs spawned from spawners: false
+[14:32:49] [Server thread/INFO]: Structure Info Saving: true
+[14:32:49] [Server thread/INFO]: Mob Spawn Range: 4
+[14:32:49] [Server thread/INFO]: Custom Map Seeds:  Village: 10387312 Feature: 14357617
+[14:32:49] [Server thread/INFO]: Max TNT Explosions: 100
+[14:32:49] [Server thread/INFO]: Cactus Growth Modifier: 100%
+[14:32:49] [Server thread/INFO]: Cane Growth Modifier: 100%
+[14:32:49] [Server thread/INFO]: Melon Growth Modifier: 100%
+[14:32:49] [Server thread/INFO]: Mushroom Growth Modifier: 100%
+[14:32:49] [Server thread/INFO]: Pumpkin Growth Modifier: 100%
+[14:32:49] [Server thread/INFO]: Sapling Growth Modifier: 100%
+[14:32:49] [Server thread/INFO]: Wheat Growth Modifier: 100%
+[14:32:49] [Server thread/INFO]: NetherWart Growth Modifier: 100%
+[14:32:49] [Server thread/INFO]: Entity Activation Range: An 32 / Mo 32 / Mi 16
+[14:32:49] [Server thread/INFO]: Sending up to 10 chunks per packet
+[14:32:49] [Server thread/INFO]: Max Entity Collisions: 8
+[14:32:49] [Server thread/INFO]: Hopper Transfer: 8 Hopper Check: 8 Hopper Amount: 1
+[14:32:49] [Server thread/INFO]: Anti X-Ray: true
+[14:32:49] [Server thread/INFO]: 	Engine Mode: 1
+[14:32:49] [Server thread/INFO]: 	Hidden Blocks: [14, 15, 16, 21, 48, 49, 54, 56, 73, 74, 82, 129, 130]
+[14:32:49] [Server thread/INFO]: 	Replace Blocks: [1, 5]
+[14:32:49] [Server thread/INFO]: Preparing start region for level 4 (Seed: 2377063609596740781)
+[14:32:49] [Server thread/INFO]: [Multiverse-Core] 5 - World(s) loaded.
+[14:32:49] [Server thread/INFO]: [Multiverse-Core] Version 2.5-b699 (API v19) Enabled - By Rigby, fernferret, lithium3141 and main--
+[14:32:49] [Server thread/INFO]: [WorldGuard] Enabling WorldGuard v6.1-TRADUZIDA
+[14:32:49] [Server thread/INFO]: [WorldGuard] (world) A inginicao da TNT NAO esta bloqueada.
+[14:32:49] [Server thread/INFO]: [WorldGuard] (world) Os isqueiros NAO estao bloqueados.
+[14:32:49] [Server thread/INFO]: [WorldGuard] (world) O fogo da lava esta bloqueado.
+[14:32:49] [Server thread/INFO]: [WorldGuard] (world) A propagacao do fogo NAO esta bloqueada.
+[14:32:49] [Server thread/INFO]: [WorldGuard] Carregando configuracao do mundo 'world'
+--------{Versao do WorldGuard editada por: RUSH}--------
+[14:32:49] [Server thread/INFO]: [WorldGuard] (newmap) A inginicao da TNT NAO esta bloqueada.
+[14:32:49] [Server thread/INFO]: [WorldGuard] (newmap) Os isqueiros NAO estao bloqueados.
+[14:32:49] [Server thread/INFO]: [WorldGuard] (newmap) O fogo da lava esta bloqueado.
+[14:32:49] [Server thread/INFO]: [WorldGuard] (newmap) A propagacao do fogo NAO esta bloqueada.
+[14:32:49] [Server thread/INFO]: [WorldGuard] Carregando configuracao do mundo 'newmap'
+--------{Versao do WorldGuard editada por: RUSH}--------
+[14:32:49] [Server thread/INFO]: [WorldGuard] (scooby) A inginicao da TNT NAO esta bloqueada.
+[14:32:49] [Server thread/INFO]: [WorldGuard] (scooby) Os isqueiros NAO estao bloqueados.
+[14:32:49] [Server thread/INFO]: [WorldGuard] (scooby) O fogo da lava esta bloqueado.
+[14:32:49] [Server thread/INFO]: [WorldGuard] (scooby) A propagacao do fogo NAO esta bloqueada.
+[14:32:49] [Server thread/INFO]: [WorldGuard] Carregando configuracao do mundo 'scooby'
+--------{Versao do WorldGuard editada por: RUSH}--------
+[14:32:49] [Server thread/INFO]: [WorldGuard] (tazermap) A inginicao da TNT NAO esta bloqueada.
+[14:32:49] [Server thread/INFO]: [WorldGuard] (tazermap) Os isqueiros NAO estao bloqueados.
+[14:32:49] [Server thread/INFO]: [WorldGuard] (tazermap) O fogo da lava esta bloqueado.
+[14:32:49] [Server thread/INFO]: [WorldGuard] (tazermap) A propagacao do fogo NAO esta bloqueada.
+[14:32:49] [Server thread/INFO]: [WorldGuard] Carregando configuracao do mundo 'tazermap'
+--------{Versao do WorldGuard editada por: RUSH}--------
+[14:32:49] [Server thread/INFO]: [WorldGuard] (fnaf) A inginicao da TNT NAO esta bloqueada.
+[14:32:49] [Server thread/INFO]: [WorldGuard] (fnaf) Os isqueiros NAO estao bloqueados.
+[14:32:49] [Server thread/INFO]: [WorldGuard] (fnaf) O fogo da lava esta bloqueado.
+[14:32:49] [Server thread/INFO]: [WorldGuard] (fnaf) A propagacao do fogo NAO esta bloqueada.
+[14:32:49] [Server thread/INFO]: [WorldGuard] Carregando configuracao do mundo 'fnaf'
+--------{Versao do WorldGuard editada por: RUSH}--------
+[14:32:49] [Server thread/INFO]: [WorldGuard] Carregando region data...
+[14:32:49] [Server thread/INFO]: Server permissions file permissions.yml is empty, ignoring it
+[14:32:49] [Server thread/INFO]: Done (1,531s)! For help, type "help" or "?"
+[14:32:50] [Craft Scheduler Thread - 0/INFO]: [33;1m[[32;22mSkinsRestorer[33;1m] [0;39m[32;1m----------------------------------------------[0;39m[m
+
+[14:32:50] [Craft Scheduler Thread - 0/INFO]: [33;1m[[32;22mSkinsRestorer[33;1m] [0;39m[32;1m    +==================+[0;39m[m
+
+[14:32:50] [Craft Scheduler Thread - 0/INFO]: [33;1m[[32;22mSkinsRestorer[33;1m] [0;39m[32;1m    |   SkinsRestorer  |[0;39m[m
+
+[14:32:50] [Craft Scheduler Thread - 0/INFO]: [33;1m[[32;22mSkinsRestorer[33;1m] [0;39m[32;1m    |------------------|[0;39m[m
+
+[14:32:50] [Craft Scheduler Thread - 0/INFO]: [33;1m[[32;22mSkinsRestorer[33;1m] [0;39m[32;1m    |  [34;1m[4m[21mStandalone Mode[0;39m[32;1m |[0;39m[m
+
+[14:32:50] [Craft Scheduler Thread - 0/INFO]: [33;1m[[32;22mSkinsRestorer[33;1m] [0;39m[32;1m    +==================+[0;39m[m
+
+[14:32:50] [Craft Scheduler Thread - 0/INFO]: [33;1m[[32;22mSkinsRestorer[33;1m] [0;39m[32;1m----------------------------------------------[0;39m[m
+
+[14:32:50] [Craft Scheduler Thread - 0/INFO]: [33;1m[[32;22mSkinsRestorer[33;1m] [0;39m[36;1m    Version: [32;1m15.5.2[0;39m[m
+
+[14:32:50] [Craft Scheduler Thread - 0/INFO]: [33;1m[[32;22mSkinsRestorer[33;1m] [0;39m[36;1m    Commit: [32;1mae257f6[0;39m[m
+
+[14:32:50] [Craft Scheduler Thread - 0/INFO]: [33;1m[[32;22mSkinsRestorer[33;1m] [0;39m[32;1m    This is the latest version![0;39m[m
+
+[14:32:50] [Craft Scheduler Thread - 0/INFO]: [33;1m[[32;22mSkinsRestorer[33;1m] [0;39m[32;1m----------------------------------------------[0;39m[m
+
+[14:32:50] [Craft Scheduler Thread - 0/INFO]: [33;1m[[32;22mSkinsRestorer[33;1m] [0;39m[34;1mDo you have issues? Read our troubleshooting guide: [33;1mhttps://skinsrestorer.net/docs/troubleshooting[0;39m[m
+
+[14:32:50] [Craft Scheduler Thread - 0/INFO]: [33;1m[[32;22mSkinsRestorer[33;1m] [0;39m[34;1mWant to support SkinsRestorer? Consider donating: [33;1mhttps://skinsrestorer.net/donate[0;39m[m
+
+[14:34:26] [Thread-9/INFO]: UUID of player LinuxHero is a95b2c06-3e41-3b97-b9cc-6ce7b04e658c
+[14:34:26] [Server thread/INFO]: LinuxHero[/127.0.0.1:54835] logged in with entity id 194 at ([world]-220.77680924293884, 41.0, 107.0288851085119)
+[14:34:32] [Thread-10/INFO]: UUID of player LinuxHero3 is fad432f6-ac44-3cb6-8cf4-c6d7f018d277
+[14:34:32] [Server thread/INFO]: LinuxHero3[/127.0.0.1:54940] logged in with entity id 195 at ([world]-220.77680924293884, 41.0, 107.0288851085119)
+[14:34:37] [Thread-11/INFO]: UUID of player LinuxHero2 is 4b4f9422-3db3-3791-9dca-f9abacc532f9
+[14:34:37] [Server thread/INFO]: LinuxHero2[/127.0.0.1:54998] logged in with entity id 196 at ([world]-220.77680924293884, 41.0, 107.0288851085119)
+[14:34:53] [Server thread/INFO]: LinuxHero issued server command: /clear
+[14:34:54] [Server thread/INFO]: LinuxHero issued server command: /hs admin
+[14:35:01] [Server thread/INFO]: LinuxHero issued server command: /hs join
+[14:35:01] [Server thread/INFO]: [0;33;1m[HideAndSeek] LinuxHero entrou no evento![m
+
+[14:35:09] [Server thread/INFO]: LinuxHero issued server command: /hs admin
+[14:35:21] [Server thread/INFO]: LinuxHero3 issued server command: /hs join
+[14:35:21] [Server thread/INFO]: [0;33;1m[HideAndSeek] LinuxHero3 entrou no evento![m
+
+[14:35:26] [Server thread/INFO]: LinuxHero2 issued server command: /hs join
+[14:35:26] [Server thread/INFO]: [0;33;1m[HideAndSeek] LinuxHero2 entrou no evento![m
+
+[14:36:32] [Server thread/INFO]: LinuxHero issued server command: /hs setseekers 2
+[14:36:39] [Server thread/INFO]: LinuxHero issued server command: /hs setseekers 3
+[14:36:41] [Server thread/INFO]: LinuxHero issued server command: /hs setseekers 1
+[14:36:46] [Server thread/INFO]: LinuxHero issued server command: /hs set-seekers 1
+[14:36:48] [Server thread/INFO]: LinuxHero issued server command: /hs set-seekers 2
+[14:36:52] [Server thread/INFO]: LinuxHero issued server command: /hs setseekers 2
+[14:36:56] [Server thread/INFO]: LinuxHero issued server command: /hs setseekers 2
+[14:37:11] [Server thread/INFO]: LinuxHero lost connection: Internal Exception: java.net.SocketException: Connection reset
+[14:37:12] [Server thread/INFO]: LinuxHero2 lost connection: Internal Exception: java.net.SocketException: Connection reset
+[14:37:20] [Server thread/INFO]: LinuxHero3 lost connection: Internal Exception: java.net.SocketException: Connection reset
+[14:37:32] [Server thread/INFO]: Stopping the server
+[14:37:32] [Server thread/INFO]: Stopping server
+[14:37:32] [Server thread/INFO]: [WorldGuard] Disabling WorldGuard v6.1-TRADUZIDA
+[14:37:32] [Server thread/INFO]: [WorldGuard] Desligando o executador e aguardando tarefas pendentes...
+[14:37:32] [Server thread/INFO]: [Multiverse-Core] Disabling Multiverse-Core v2.5-b699
+[14:37:32] [Server thread/INFO]: [System] Disabling System v1.14.3
+[14:37:32] [Server thread/INFO]: [HideAndSeek] Disabling HideAndSeek v1.0-SNAPSHOT
+[14:37:32] [Server thread/INFO]: [HideAndSeek] HideAndSeek foi desativado!
+[14:37:32] [Server thread/INFO]: [WorldEdit] Disabling WorldEdit v6.1.8-SNAPSHOT;cd4729f
+[14:37:32] [Server thread/INFO]: [SkinsRestorer] Disabling SkinsRestorer v15.5.2
+[14:37:32] [Server thread/INFO]: [AlwaysDay] Disabling AlwaysDay v2.2.8
+[14:37:32] [Server thread/INFO]: [AlwaysDay] AlwaysDay v2.2.8 is now disabled.
+[14:37:32] [Server thread/INFO]: Please donate at the AlwaysDay page (http://dev.bukkit.org/server-mods/always-day/) if you are enjoying this plugin! Any contributions are greatly appreciated!
+[14:37:32] [Server thread/INFO]: Saving players
+[14:37:32] [Server thread/INFO]: Saving worlds
+[14:37:32] [Server thread/INFO]: Saving chunks for level 'world'/Overworld
+[14:37:32] [Server thread/INFO]: Saving chunks for level 'newmap'/Overworld
+[14:37:32] [Server thread/INFO]: Saving chunks for level 'scooby'/Overworld
+[14:37:32] [Server thread/INFO]: Saving chunks for level 'tazermap'/Overworld
+[14:37:32] [Server thread/INFO]: Saving chunks for level 'fnaf'/Overworld

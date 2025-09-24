@@ -1,0 +1,28 @@
+AreaNaoVip:
+  world: world
+  x: 0.0
+  y: 100.0
+  z: 0.0
+  yaw: 0.0
+  pitch: 0.0
+AreaVip:
+  world: world
+  x: 15.0
+  y: 100.0
+  z: 15.0
+  yaw: 0.0
+  pitch: 0.0
+Spawn:
+  world: world
+  x: -220.77680924293884
+  y: 41.0
+  z: 107.0288851085119
+  yaw: -179.93727
+  pitch: 16.127382
+SpawnVip:
+  world: world
+  x: -220.77680924293884
+  y: 41.0
+  z: 107.0288851085119
+  yaw: -179.93727
+  pitch: 16.127382
